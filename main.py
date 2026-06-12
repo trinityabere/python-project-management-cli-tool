@@ -16,7 +16,7 @@ import logging
 import sys
 
 from utils.storage import ensure_data_dir
-from cli import user_cmds, project_cmds, task_cmds
+from cli import user_commands, project_commands, task_commands
 
 logging.basicConfig(
     level=logging.WARNING,
@@ -50,9 +50,9 @@ Examples:
     subparsers.required = True
 
     # Register command groups
-    user_cmds.register(subparsers)
-    project_cmds.register(subparsers)
-    task_cmds.register(subparsers)
+    user_commands.register(subparsers)
+    project_commands.register(subparsers)
+    task_commands.register(subparsers)
 
     return parser
 
